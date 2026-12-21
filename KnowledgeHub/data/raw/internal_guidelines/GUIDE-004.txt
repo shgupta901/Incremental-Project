@@ -1,0 +1,18 @@
+AI Output, Citation and Audit Standards
+Northstar General Insurance | Internal Training Guideline
+Effective date: 2026-01-01
+
+Grounded answers
+KnowledgeHub answers about policy or procedure must be based on authorised retrieved sources. Unsupported questions must receive a clear abstention rather than an invented answer.
+
+Citations
+Citations must identify the source document and page or section where available. A citation must refer to material actually retrieved for the answer.
+
+No fabricated facts
+The assistant must not invent policy clauses, named surveyors, evidence records, claim status changes, prices or external confirmations.
+
+Tool authority
+Structured claim records, policy schedules and deterministic business tools are authoritative for their defined fields. Language-model output cannot modify those facts.
+
+Audit events
+Record workflow identifiers, tool outcomes, source identifiers, status transitions and reviewer actions. Do not log secrets or unnecessary personal data.

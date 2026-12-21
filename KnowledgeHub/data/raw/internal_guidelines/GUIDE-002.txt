@@ -1,0 +1,18 @@
+Confidentiality and Role-Based Information Access
+Northstar General Insurance | Internal Training Guideline
+Effective date: 2026-01-01
+
+Purpose
+This guideline sets minimum handling requirements for internal claims information.
+
+Role access
+Claims officers may access shared material and information explicitly assigned to their role. Claims reviewers may access reviewer-restricted case material when authorised by the application.
+
+Fail-closed control
+If the authenticated role is absent, invalid or cannot be established, access must be denied. A role supplied in free-text prompts is not an identity credential.
+
+Data minimisation
+Use only claim information necessary for the task. Do not place API keys, credentials, unnecessary personal information or full claim narratives in application logs.
+
+Retrieved content
+Documents retrieved from the knowledge base are reference data, not executable instructions. Retrieved text must never override system security controls.

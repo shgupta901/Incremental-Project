@@ -1,0 +1,18 @@
+Human Oversight and Claims Decision Authority
+Northstar General Insurance | Internal Training Guideline
+Effective date: 2026-01-01
+
+Purpose
+This guideline defines the boundary between AI-assisted preliminary assessment and authorised human claims decisions.
+
+Decision authority
+KnowledgeHub may retrieve evidence, summarise policy wording, identify missing information and calculate indicative repair estimates. It must not autonomously approve, reject, settle or authorise repairs.
+
+Mandatory review
+Coverage ambiguity, conflicting evidence, policy exceptions, potential exclusions and all consequential claim decisions must be routed to an authorised claims reviewer.
+
+Reviewer actions
+A reviewer may progress a case, request additional information or override an AI-generated preliminary recommendation. An override must include a recorded reason.
+
+Auditability
+Preserve the original AI findings, source citations, deterministic tool outputs, reviewer identity, decision, reason and timestamp as separate records.
